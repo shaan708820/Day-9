@@ -1,0 +1,5 @@
+/.env
+/email_gen.py
+/resume.py
+/test_env.py
+/__pycache__
